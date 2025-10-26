@@ -1,0 +1,18 @@
+#puzzle-container {
+    width: 400px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 2px;
+    margin-bottom: 15px;
+}
+
+.puzzle-piece {
+    width: 100%;
+    height: 100%;
+    background-size: 400px 400px; /* size of entire puzzle image */
+    border: 1px solid #ccc;
+    cursor: grab;
+    user-select: none;
+}
